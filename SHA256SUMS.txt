@@ -1,0 +1,2 @@
+252299d93a6afc808d0f431faa5d0d8fb9e0358bfa181258d0317eed6a2ecc0d  wa-sms-gui-linux-x86_64
+c41ed3d3023a518e92baa71474e953aaf077c35130b94fb7daf8e50c26d6c358  wa-sms-gui-windows-x64.exe
